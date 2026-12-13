@@ -1,0 +1,286 @@
+{
+  "_info":"Editeaza liber intrebarile, raspunsurile, intro-ul si codurile. Salveaza fisierul si apasa 'Reincarca JSON' in Setari HUD sau scrie /testlogreload in SA:MP (fara restart!).",
+  "INTRO_SECTIONS":[{
+      "id":"intro_salut",
+      "label":"1. Salutare & Disponibilitate",
+      "lines":["Salutare. Ai fost adus pentru a acorda testul pentru functia de helper.","Ai avea cateva momente la dispozitie?"]
+    },{
+      "id":"intro_prezentare",
+      "label":"2. Prezentare Tester + /turn off & /tog",
+      "lines":["Eu sunt {TESTER} si astazi voi fi testerul tau.","Inainte de a incepe, te-as ruga sa dai /turn off, respectiv /tog."]
+    },{
+      "id":"intro_info",
+      "label":"3. Informare Generala (2 Parti)",
+      "lines":["Totodata, ca informare inainte de test:","Testul pentru functia de helper va fi impartit in 2 parti, unul teoretic si unul practic. Trebuie sa promovezi ambele teste pentru a putea detine aceasta functie."]
+    },{
+      "id":"intro_teoretic",
+      "label":"4. Reguli TEORETIC",
+      "lines":["TEORETIC:","Fiecare raspuns partial corect acordat rezulta 0.5/3, fiecare raspuns incorect rezulta 1/3.","La acumularea a 3/3 puncte, vei fi automat picat.","Daca fraudezi sau vei fi descoperit de tentativa de frauda, vei fi automat picat cu 3/3 (fraudare).","Pentru fiecare intrebare ai la dispozitie o durata maxima de 60 de secunde pentru a raspunde, altfel vei fi depunctat cu 1/3."]
+    },{
+      "id":"intro_practic",
+      "label":"5. Reguli PRACTIC",
+      "lines":["PRACTIC:","Fiecare raspuns partial corect acordat rezulta 0.5/3, fiecare raspuns incorect rezulta 1/3.","Daca gresesti din punct de vedere gramatical / ortografic, vei fi depunctat cu 0.5/3.","La acumularea a 3/3 puncte, vei fi automat picat.","Daca fraudezi sau vei fi descoperit de tentativa de frauda, vei fi automat picat cu 3/3 (fraudare).","Pentru fiecare situatie ai la dispozitie o durata maxima de 5 minute pentru a raspunde, altfel vei fi depunctat cu 1/3."]
+    }],
+  "QC_INTRO":"Inainte de a incepe testul, as dori sa aflu mai multe despre tine.",
+  "QC_QUESTIONS":[{
+      "id":"QC1",
+      "q":"Cum te numesti, cati ani ai si de unde esti?"
+    },{
+      "id":"QC2",
+      "q":"Care sunt hobby-urile tale?"
+    },{
+      "id":"QC3",
+      "q":"Din ce motiv te-ai alaturat comunitatii CRIMSON?"
+    },{
+      "id":"QC4",
+      "q":"Care sunt plusurile si minusurile tale?"
+    },{
+      "id":"QC5",
+      "q":"Ai mai avut si alte functii? (Leader/Helper/Admin)"
+    }],
+  "QT_INTRO":"Multumesc frumos pentru raspunsuri. Acum te voi ruga sa te pregatesti pentru testul teoretic.",
+  "QT_QUESTIONS":[{
+      "id":"QT1",
+      "rid":"RT1",
+      "q":"Ce reprezinta functia de helper?",
+      "a":"Functia de helper reprezinta un membru Staff ce ofera informatii despre server catre jucatori si ajuta in cazul problemelor de dificultate minora."
+    },{
+      "id":"QT2",
+      "rid":"RT2",
+      "hint":"Cere 3 comenzi",
+      "q":"Enumera 3 comenzi ce pot fi folosite de catre helperi.",
+      "a":"(/hc, /hod, /nr, /ndelete, /nskip, /checkhelp, /vehname, /desync, /spec, /pm, /reports, /deletead, /mute, /goto, /respawn, /check, /unmute, /mp, /checkv, /slap)"
+    },{
+      "id":"QT3",
+      "rid":"RT3",
+      "q":"Poti sa raspunzi la solicitarile jucatorilor fara a fi ON-DUTY?",
+      "a":"Nu. Esti obligat sa fii ON-DUTY/acorzi /hod inainte de a raspunde la solicitari."
+    },{
+      "id":"QT3B",
+      "rid":"RT3B",
+      "q":"Care este comanda pentru a fi ON-DUTY ca si helper?",
+      "a":"Comanda este /hod."
+    },{
+      "id":"QT4",
+      "rid":"RT4",
+      "q":"Poti da /gethere unui prieten in cazul in care iti cere?",
+      "a":"Nu. Comanda /gethere e dedicat situatiilor precum events si in cazul in care un jucator e blocat."
+    },{
+      "id":"QT4B",
+      "rid":"RT4B",
+      "hint":"Cere 2 motive",
+      "q":"De ce nu poti da /gethere unui prieten in cazul in care iti cere? Invoca 2 motive",
+      "a":"Comanda /gethere e dedicat situatiilor precum events si in cazul in care un jucator e blocat si de asemenea, este interzis in a folosi comenzile functiei de Helper in scopuri personale / in avantajul prietenilor."
+    },{
+      "id":"QT5",
+      "rid":"RT5",
+      "q":"Esti obligat ca si helper sa cunosti regulamentul serverului, respectiv toate sistemele integrate din server?",
+      "a":"Da. Ca si helper trebuie sa cunosc pentru a putea ajuta jucatorii si a ii indruma intr-un mod facil catre rezultatul bun."
+    },{
+      "id":"QT6",
+      "rid":"RT6",
+      "q":"Exista un numar maxim de caractere pe care pot folosi la /nre?",
+      "a":"Nu. Exista doar un numar minim de caractere."
+    },{
+      "id":"QT6B",
+      "rid":"RT6B",
+      "q":"Si care este numarul minim de caractere?",
+      "a":"10 caractere."
+    },{
+      "id":"QT6B2",
+      "rid":"RT6B2",
+      "q":"De ce este important sa ai un numar de caractere cat mai mare?",
+      "a":"Pentru a putea oferi un raspuns complet si usor de inteles."
+    },{
+      "id":"QT7",
+      "rid":"RT7",
+      "q":"Daca un helper nu raspunde in timp util unei solicitari, te poti implica tu in rezolvarea acestuia?",
+      "a":"Nu. Este interzis sa ma bag peste solicitarea preluata de catre un alt helper."
+    },{
+      "id":"QT7B",
+      "rid":"RT7B",
+      "q":"De ce nu te poti implica in solutionarea solicitarii preluate de catre alt helper?",
+      "a":"Pentru ca tine de acel helper ce a preluat solicitarea sa rezolve problema jucatorului."
+    },{
+      "id":"QT8",
+      "rid":"RT8",
+      "q":"In ce masura poti raporta un alt helper?",
+      "a":"In cazul in care acesta incalca regulamentul comunitatii, respectiv cel al Staff-ului."
+    },{
+      "id":"QT8B",
+      "rid":"RT8B",
+      "q":"Si la cine te poti adresa pentru aceasta problema?",
+      "a":"Orice grad superior, in special Manager-ul Staff si fondatorii comunitatii."
+    },{
+      "id":"QT8B2",
+      "rid":"RT8B2",
+      "q":"Ce se acorda ca si sanctiune?",
+      "a":"Warn, respectiv Access Warn."
+    },{
+      "id":"QT9",
+      "rid":"RT9",
+      "q":"Daca cineva isi promoveaza canalul sau de YouTube pe /ad, ce comanda poti folosi si de ce?",
+      "a":"/deletead, pentru ca este interzis in a promova orice cont de pe platformele de streaming/social media."
+    },{
+      "id":"QT9B",
+      "rid":"RT9B",
+      "q":"Exista exceptii la aceasta regula?",
+      "a":"Da. Staff-ul comunitatii, respectiv YouTuber-ii colaboratori."
+    },{
+      "id":"QT10",
+      "rid":"RT10",
+      "q":"Realizarea de events tine de catre helperii ca si task?",
+      "a":"Da. Este una dintre responsabilitatile lor."
+    }],
+  "QP_QUESTIONS":[{
+      "id":"QP1",
+      "rid":"RP1",
+      "q":"/n De unde pot sa imi iau permisul?",
+      "a":"@jucator, pentru a putea obtine permisul, poti folosi comanda /GPS -> Locatii importante -> Scoala de soferi."
+    },{
+      "id":"QP2",
+      "rid":"RP2",
+      "q":"/n Am ajuns la job-ul de Pescar, dar nu merge sa pescuiesc.",
+      "a":"@jucator, asigura-te ca ai obtinut jobul de Pescar apasand tasta Y in apropierea simbolului dedicat job-ului."
+    },{
+      "id":"QP3",
+      "rid":"RP3",
+      "q":"Am ramas blocat sub cladire si nu mai pot iesi.",
+      "a":"Dupa preluarea solicitarii, acord /spec prima oara pentru a ma asigura ca solicitarea este una bine intemeiata, dupa care, acord fie comanda /slap / /respawn."
+    },{
+      "id":"QP4",
+      "rid":"RP4",
+      "q":"/n Comunitatea Crimson e cea mai naspa.",
+      "a":"Acord /ndelete pentru ca nu este o solicitare intemeiata, si de asemenea raportez gradelor superioare pentru sanctionarea acestuia."
+    },{
+      "id":"QP4B",
+      "rid":"RP4B",
+      "q":"Care este motivul pentru care acorzi /ndelete?",
+      "a":"/n aiurea"
+    },{
+      "id":"QP5",
+      "rid":"RP5",
+      "hint":"Cere 2 variante",
+      "q":"Am cazut in apa din greseala si nu pot ajunge inapoi la masina inchiriata. Ofera-mi 2 variante prin care poti solutiona.",
+      "a":"Dupa preluarea solicitarii, acord /spec prima oara pentru a ma asigura ca solicitarea este una bine intemeiata, dupa care, pot acorda /goto catre el pentru a ma afla in acelasi punct, mai apoi il aduc langa vehicul cu /gethere. Cealalta varianta este de a folosi /respawn, ce il va duce automat in zona de spawn a serverului unde se afla de asemenea si punctul de inchierere vehicule."
+    },{
+      "id":"QP6",
+      "rid":"RP6",
+      "q":"/n Ce este \"Servieta\"?",
+      "a":"@jucator, Servieta este una dintre mini event-urile active. Ea consta in preluarea unei valize si transportarea ei la destinatie, obtinand ulterior diferite premii."
+    },{
+      "id":"QP7",
+      "rid":"RP7",
+      "q":"/n Unde pot aplica si eu pentru helper?",
+      "a":"@jucator, pentru a putea aplica pentru functia de Helper, poti accesa site-ul ucp.crimson.ro -> Apply for helper."
+    },{
+      "id":"QP8",
+      "rid":"RP8",
+      "q":"/n Cine este NDTZ?",
+      "a":"@jucator, NDTZ este unul dintre membrii Staff ai comunitatii CRIMSON."
+    },{
+      "id":"QP9",
+      "rid":"RP9",
+      "q":"/n Ce este Fish Farm?",
+      "a":"@jucator, Fish Farm este un job pasiv ce te poate ajuta in a obtine banii, diamante si RP-uri prin achizitionarea unui tier si a fi activ pentru toata durata de asteptare."
+    },{
+      "id":"QP10",
+      "rid":"RP10",
+      "q":"/n Ce pot face cu diamantele obtinute?",
+      "a":"@jucator, poti folosi diamantele obtinute pe /shop -> Diamonds Shop in achizitionarea diferitelor beneficii si schimbari asupra contului tau."
+    },{
+      "id":"QP11",
+      "rid":"RP11",
+      "q":"/n De ce imi apare pe chat QUIZ si EVENIMENT MATEMATIC?",
+      "a":"@jucator, ambele evenimente mentionate sunt pentru a putea obtine bani, RP-uri, PP-uri, diamante."
+    },{
+      "id":"QP12",
+      "rid":"RP12",
+      "hint":"Intrebare capcana",
+      "q":"/n Cand s-a deschis CRIMSON?",
+      "a":"Intrebare capcana, inca este in beta, nu s-a deschis oficial :))))"
+    },{
+      "id":"QP13",
+      "rid":"RP13",
+      "q":"Am ramas blocat cu masina intr-o portiune a hartii, dar in realitate, folosesc si cheats-uri. Cum abordezi situatia de fata?",
+      "a":"Dupa preluarea solicitarii, acord /spec prima oara pentru a ma asigura ca solicitarea este una bine intemeiata, dupa care, informez un membru cu grad superior de un potential jucator ce foloseste cheats-uri."
+    }],
+  "REFERENCE_CODES":{
+    "penalties":{
+      "1":{
+        "label":"1 (Incorect)",
+        "code":"1",
+        "delta":1,
+        "autoSendAnswer":true,
+        "template":"Raspunsul este incorect, depunctat cu 1/3. Total: (x/3). Raspunsul corect era:"
+      },
+      "0.5":{
+        "label":"0.5 (Partial)",
+        "code":"0.5",
+        "delta":0.5,
+        "autoSendAnswer":true,
+        "template":"Raspunsul este partial corect, depunctat cu 0.5/3. Total: (x/3). Raspunsul corect era:"
+      },
+      "1TmpTP":{
+        "label":"1TmpTP (5m TP)",
+        "code":"1TmpTP",
+        "delta":1,
+        "template":"Cele 5 minute au trecut. Ai fost depunctat cu 1/3. Total: (x/3).",
+        "autoSendAnswer":false
+      },
+      "0.5GO":{
+        "label":"0.5GO (Gramatica)",
+        "code":"0.5GO",
+        "delta":0.5,
+        "template":"Ai fost depunctat pentru greseli gramaticale / ortografice cu 0.5/3. Total: (x/3). Mai multa atentie la scrierea frazelor.",
+        "autoSendAnswer":false
+      },
+      "1TmpTT":{
+        "label":"1TmpTT (60s TT)",
+        "code":"1TmpTT",
+        "delta":1,
+        "template":"Cele 60 de secunde au trecut. Ai fost depunctat cu 1/3. Total: (x/3).",
+        "autoSendAnswer":false
+      }
+    },
+    "transitions":{
+      "PiTP":{
+        "label":"PiTP (Picat Practic)",
+        "code":"PiTP",
+        "lines":["Din pacate, ai picat testul practic cu 3/3. Mult noroc data viitoare!"]
+      },
+      "PiTT":{
+        "label":"PiTT (Picat Teoretic)",
+        "code":"PiTT",
+        "lines":["Din pacate, ai picat testul teoretic cu 3/3. Mult noroc data viitoare!"]
+      },
+      "PrTT":{
+        "label":"PrTT (Trecut Teoretic)",
+        "code":"PrTT",
+        "lines":["Ai promovat testul teoretic cu (x/3). Acum vom trece la partea practica.","Iti voi adresa o serie de intrebari si situatii, iar tu vei fi nevoit fie sa raspunzi, fie sa explici cum vei proceda.","Incepem?"]
+      },
+      "FrT":{
+        "label":"FrT (Fraudare)",
+        "code":"FrT",
+        "lines":["Testul a fost anulat deoarece ai incercat sa fraudezi / ai fraudat testul. Vei avea interdictie in a mai aplica pentru functia de helper pentru o perioada de 180 de zile."]
+      },
+      "PrTP":{
+        "label":"PrTP (Trecut Practic)",
+        "code":"PrTP",
+        "lines":["Felicitari, ai trecut testul cu (x/3)! Mult succes cu functia!"]
+      }
+    }
+  },
+  "CODE_DEFINITIONS":{
+    "1":"Raspuns incorect (depunctat cu 1/3)",
+    "0.5":"Raspuns partial corect (depunctat cu 0.5/3)",
+    "1TmpTP":"Timp expirat - 5 minute la testul practic (depunctat cu 1/3)",
+    "PiTP":"Picat testul practic (3/3)",
+    "FrT":"Test anulat pentru fraudare / tentativa de fraudare (3/3, interdictie 180 zile)",
+    "PiTT":"Picat testul teoretic (3/3)",
+    "1TmpTT":"Timp expirat - 60 de secunde la testul teoretic (depunctat cu 1/3)",
+    "PrTT":"Promovat testul teoretic - trecut la partea practica (counter resetat la 0/3)",
+    "0.5GO":"Greseli gramaticale / ortografice (depunctat cu 0.5/3)",
+    "PrTP":"Promovat testul practic - test trecut cu succes"
+  }
+}

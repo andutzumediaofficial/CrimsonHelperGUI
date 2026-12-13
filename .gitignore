@@ -1,0 +1,10 @@
+# Setari personale (contine Discord Webhook URL privat)
+MoonLoader/config/HelperTestLog.json
+
+# Log-uri reale ale candidatilor
+MoonLoader/HelperTestLogs/*.txt
+
+# Fisiere temporare / sistem
+*.log
+.DS_Store
+Thumbs.db
