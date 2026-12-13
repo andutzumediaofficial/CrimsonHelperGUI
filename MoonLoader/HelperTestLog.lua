@@ -433,7 +433,7 @@ local uiAnim = {
     lastFrameTime = os.clock(),
     splashActive = false,
     splashStart = 0,
-    splashDuration = 1.25,
+    splashDuration = 3.20,
     splashPlayedOnce = false,
     openMenuPopup = false,
     menuAnim = 0.0,
@@ -2653,7 +2653,7 @@ end
 
 local function drawSplashScreen()
     local elapsed = os.clock() - uiAnim.splashStart
-    local fadeOutWindow = 0.28
+    local fadeOutWindow = 0.40
     local loadDur = math.max(0.2, uiAnim.splashDuration - fadeOutWindow)
     local rawProg = math.min(1.0, math.max(0.0, elapsed / loadDur))
     local prog = 1.0 - math.pow(1.0 - rawProg, 3.0)
@@ -2697,13 +2697,16 @@ local function drawSplashScreen()
     dl:AddText(imgui.ImVec2(cx - tsz.x * 0.5, cy + 44), imgui.U32(0.96, 0.97, 0.99, a), titleStr)
     popFont(fonts.title)
 
-    local stStr = rawProg < 0.35 and "Initializare module..."
-        or (rawProg < 0.72 and ("Detectare SA:MP (" .. getTesterName() .. ")...")
-        or (rawProg < 0.98 and "Pregatire TestLog..." or "Gata!"))
+    local tester = getTesterName()
+    local stStr = rawProg < 0.25 and "Initializare CRIMSON Studio..."
+        or (rawProg < 0.55 and ("Detectare SA:MP (" .. tester .. ")...")
+        or (rawProg < 0.82 and "Incarcare intrebari (HelperQuestions.json)..."
+        or (rawProg < 0.96 and "Pregatire TestLog..."
+        or ("Gata! Bun venit, " .. tester))))
     local stsz = imgui.CalcTextSize(stStr)
     dl:AddText(imgui.ImVec2(cx - stsz.x * 0.5, cy + 72), imgui.U32(0.60, 0.65, 0.74, a), stStr)
 
-    local barW, barH = 224, 6
+    local barW, barH = 240, 6
     local bx = cx - barW * 0.5
     local by = cy + 100
     dl:AddRectFilled(imgui.ImVec2(bx, by), imgui.ImVec2(bx + barW, by + barH), imgui.U32(0.12, 0.15, 0.22, a), 3.0)
@@ -2714,6 +2717,9 @@ local function drawSplashScreen()
             3.0
         )
     end
+    local subStr = "Tester: " .. tester .. "  |  CRIMSON SA:MP"
+    local subsz = imgui.CalcTextSize(subStr)
+    dl:AddText(imgui.ImVec2(cx - subsz.x * 0.5, cy + 118), imgui.U32(0.48, 0.56, 0.68, a), subStr)
     dl:PopClipRect()
 
     if elapsed >= uiAnim.splashDuration then
